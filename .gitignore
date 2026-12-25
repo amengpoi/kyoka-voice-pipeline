@@ -1,0 +1,40 @@
+# Model weights and indexes
+*.pth
+*.pt
+*.ckpt
+*.index
+*.bin
+
+# Audio, features, training artifacts
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.ogg
+*.npy
+*.npz
+*.log
+dataset_raw/
+data/
+logs/
+separated/
+output/
+assets/weights/
+assets/indices/
+assets/pretrained_v2/
+
+# Local secrets and environment
+.env
+*.token
+*secret*
+config.local.*
+
+# Python and editors
+__pycache__/
+*.pyc
+.venv/
+venv/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
